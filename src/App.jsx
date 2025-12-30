@@ -303,7 +303,7 @@ const Portfolio = () => {
               title="Drowsiness Detection System"
               role="Researcher & Dev"
               tech={['Python', 'Computer Vision', 'Deep Learning', 'IoT']}
-              description="Conceptualized a specialized Computer Vision system validated through rigorous academic research. Engineered a Python backend for high-frequency data streams. Findings published in the Journal of Science and Technology."
+              description="Developed an AI-powered drowsiness detection system utilizing Computer Vision and IoT integration for automotive safety. I engineered a high-frequency Python backend optimized for embedded devices, enabling real-time driver monitoring. This project successfully bridged the gap between theory and practice, with findings published in the Journal of Science and Technology."
             />
             <ProjectCard
               title="Central Food Wholesales System"
